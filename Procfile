@@ -1,0 +1,1 @@
+web: uvicorn pedEx:app --host 0.0.0.0 --port $PORT
